@@ -1,6 +1,6 @@
 # Hi, I'm Pedro 👋
 
-Full stack web developer from Nova Friburgo, Brazil. Information Systems student at CEFET/RJ and IT intern at Styllus.
+Full stack web developer from Nova Friburgo, Brazil. Information Systems student at CEFET/RJ and systems development intern at Styllus.
 
 **Open to remote junior developer roles, internships and freelance work.**
 
